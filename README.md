@@ -1,66 +1,87 @@
-# Daffodil International University - Website Clone
+# Daffodil International University Website
 
-A fully functional, modern React web application that replicates the design and UI of Daffodil International University's website (https://dev.daffodilvarsity.edu.bd/).
+A modern, responsive website for Daffodil International University built with React, TypeScript, and Vite.
 
-## 🎨 Features
+![DIU Website](public/campus-hero.png)
 
-- **Modern Design**: Premium UI with vibrant gradients, smooth animations, and glassmorphism effects
-- **Fully Responsive**: Optimized for all devices (Mobile, Tablet, Desktop)
-- **SEO Optimized**: Comprehensive meta tags for search engines and social media
-- **Interactive Components**: Hover effects, dropdown menus, and smooth transitions
-- **Performance Focused**: Built with Vite for lightning-fast development and production builds
+## 🌟 Features
+
+- **Modern Hero Section**: Beautiful campus background with inspiring messaging
+- **Rankings Showcase**: Display of global university rankings (QS, THE, Webometrics)
+- **Programs Directory**: Comprehensive listing of undergraduate and graduate programs
+- **Scholarship Information**: Details about scholarship opportunities
+- **Events Calendar**: Upcoming university events and activities
+- **Responsive Design**: Fully responsive across all devices (mobile, tablet, desktop)
+- **Premium UI/UX**: Glassmorphism effects, smooth animations, and modern design patterns
 
 ## 🚀 Tech Stack
 
-- **React 18** with TypeScript
-- **Vite** - Next Generation Frontend Tooling
-- **Lucide React** - Beautiful icon library
-- **CSS Variables** - Comprehensive design system
-- **Modern CSS** - Flexbox, Grid, Animations
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: CSS3 with CSS Variables
+- **Icons**: Lucide React
+- **Deployment**: Ready for deployment on Vercel, Netlify, or GitHub Pages
 
-## 📦 Installation
+## 📋 Prerequisites
 
-1. **Clone or navigate to the project directory:**
-   ```bash
-   cd /Users/babulhossenshuvo/Desktop/Uni
-   ```
+Before you begin, ensure you have the following installed:
+- Node.js (v16 or higher)
+- npm or yarn
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+## 🛠️ Installation
 
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+1. Clone the repository:
+```bash
+git clone https://github.com/YOUR_USERNAME/diu-website.git
+cd diu-website
+```
 
-4. **Open your browser:**
-   Navigate to `http://localhost:5173/`
+2. Install dependencies:
+```bash
+npm install
+```
 
-## 🏗️ Project Structure
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## 📦 Build for Production
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📁 Project Structure
 
 ```
-Uni/
+diu-website/
+├── public/
+│   ├── campus-hero.png      # Hero section background image
+│   └── vite.svg
 ├── src/
 │   ├── components/
-│   │   ├── Header.tsx          # Sticky navigation with dropdowns
-│   │   ├── Header.css
-│   │   ├── Hero.tsx            # Hero section with gradient background
-│   │   ├── Hero.css
-│   │   ├── Vision.tsx          # Vision section with interactive cards
-│   │   ├── Vision.css
-│   │   ├── Scholarship.tsx     # Scholarship section with animated circle
-│   │   ├── Scholarship.css
-│   │   ├── Events.tsx          # Events grid section
-│   │   ├── Events.css
-│   │   ├── Footer.tsx          # Comprehensive footer with newsletter
-│   │   └── Footer.css
-│   ├── App.tsx                 # Main application component
-│   ├── App.css
-│   ├── main.tsx               # Application entry point
-│   └── index.css              # Global styles and design system
-├── index.html                 # HTML template with SEO tags
+│   │   ├── Header.tsx       # Navigation header
+│   │   ├── Hero.tsx         # Hero section with campus image
+│   │   ├── Rankings.tsx     # University rankings showcase
+│   │   ├── Programs.tsx     # Degree programs listing
+│   │   ├── Scholarship.tsx  # Scholarship information
+│   │   ├── Events.tsx       # Events calendar
+│   │   └── Footer.tsx       # Footer with links and contact
+│   ├── App.tsx              # Main application component
+│   ├── index.css            # Global styles and design system
+│   └── main.tsx             # Application entry point
+├── index.html
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
@@ -68,114 +89,75 @@ Uni/
 
 ## 🎨 Design System
 
-### Color Palette
-- **Primary**: `#034EA2` (DIU Blue)
-- **Primary Dark**: `#011D3C` (Navy)
-- **Accent**: `#00A8E8` (Light Blue)
-- **Highlight**: `#FFD700` (Gold)
+The website uses a comprehensive design system with:
+- **Color Palette**: Professional blue tones with accent colors
+- **Typography**: Modern font hierarchy with responsive sizing
+- **Spacing**: Consistent spacing scale using CSS variables
+- **Components**: Reusable button, card, and section components
+- **Animations**: Smooth transitions and hover effects
 
-### Typography
-- **Font Family**: Inter (Google Fonts)
-- **Sizes**: Responsive scale from 0.75rem to 3.75rem
-- **Weights**: 300, 400, 500, 600, 700, 800, 900
-
-### Spacing System
-- Uses CSS variables for consistent spacing
-- Scale: xs (0.25rem) to 4xl (6rem)
-
-## 🌟 Key Components
-
-### Header
-- Sticky navigation bar
-- Dropdown menus for each section
-- Mobile-responsive hamburger menu
-- Search functionality
-- "Apply Now" CTA button
+## 🌐 Sections
 
 ### Hero Section
-- Full-viewport height
-- Gradient background with overlay
-- Animated statistics grid
-- Dual CTA buttons
-- Scroll indicator
+- Campus background image
+- "Beyond Classrooms, We Build Futures" messaging
+- Bottom banner with #1 in Bangladesh highlight
 
-### Vision Section
-- Interactive cards with hover effects
-- Icon-based navigation
-- Call-to-action section
-- Responsive grid layout
+### Rankings Section
+- QS World University Rankings 2025
+- THE World University Rankings 2024
+- Webometrics Global Rankings 2025-26
+- THE Interdisciplinary Science Rankings 2025
+
+### Programs Section
+- 38 programs across 6 faculties
+- Undergraduate and Graduate pathways
+- Organized by category:
+  - Engineering & Technology
+  - Business & Economics
+  - Arts & Humanities
+  - Science & Technology
 
 ### Scholarship Section
-- Dark themed section
-- Animated SVG percentage circle
-- Feature highlights
-- Student testimonials
-- Glassmorphism effects
+- Up to 50% scholarship opportunities
+- Application information
 
 ### Events Section
-- Grid layout for event cards
-- Category badges
-- Featured event highlighting
-- Gradient backgrounds for visual appeal
-
-### Footer
-- Newsletter subscription
-- Multi-column link organization
-- Social media integration
-- Contact information
-- Scroll-to-top button
-
-## 📱 Responsive Breakpoints
-
-- **Desktop**: > 1024px
-- **Tablet**: 768px - 1024px
-- **Mobile**: < 768px
-
-## 🎯 SEO Features
-
-- Comprehensive meta tags
-- Open Graph tags for social sharing
-- Twitter Card integration
-- Semantic HTML structure
-- Descriptive page title and description
-
-## 🚀 Build for Production
-
-```bash
-npm run build
-```
-
-The optimized production build will be in the `dist/` directory.
-
-## 🎨 Customization
-
-### Changing Colors
-Edit the CSS variables in `src/index.css`:
-```css
-:root {
-  --color-primary: #034EA2;
-  --color-primary-dark: #011D3C;
-  /* ... more variables */
-}
-```
-
-### Adding New Sections
-1. Create a new component in `src/components/`
-2. Import and add it to `App.tsx`
-3. Style it using the existing design system
-
-## 📄 License
-
-This is a demonstration project created for educational purposes.
+- Innovation Hub
+- Open Theater
+- Campus facilities
 
 ## 🤝 Contributing
 
-This is a clone/replica project. Feel free to use it as a template for your own university or educational institution website.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📞 Support
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-For questions or issues, please refer to the original Daffodil International University website at https://daffodilvarsity.edu.bd/
+## 📝 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 👨‍💻 Author
+
+**Babul Hossen Shuvo**
+
+## 🙏 Acknowledgments
+
+- Daffodil International University for inspiration
+- React and Vite communities for excellent tools
+- Lucide React for beautiful icons
+
+## 📞 Contact
+
+For any inquiries or support, please contact:
+- Email: info@daffodilvarsity.edu.bd
+- Website: https://daffodilvarsity.edu.bd
+- Phone: +880-2-55668200
 
 ---
 
-**Built with ❤️ using React + Vite**
+Made with ❤️ for Daffodil International University
