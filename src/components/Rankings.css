@@ -1,0 +1,124 @@
+.rankings {
+    position: relative;
+    background: linear-gradient(135deg, #011D3C 0%, #034EA2 100%);
+    color: var(--color-white);
+    overflow: hidden;
+    padding: var(--spacing-4xl) 0;
+}
+
+.rankings-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100%" height="100%" fill="url(%23dots)"/></svg>');
+    opacity: 0.5;
+}
+
+.rankings-content {
+    position: relative;
+    z-index: 1;
+}
+
+.rankings-quote {
+    text-align: center;
+    margin-bottom: var(--spacing-3xl);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.quote-mark {
+    font-size: 4rem;
+    color: rgba(255, 255, 255, 0.3);
+    font-family: Georgia, serif;
+    line-height: 0;
+}
+
+.quote-text {
+    font-size: var(--font-size-2xl);
+    font-weight: 400;
+    color: var(--color-white);
+    line-height: var(--line-height-relaxed);
+    margin: var(--spacing-md) 0;
+    font-style: italic;
+}
+
+.rankings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-2xl);
+}
+
+.ranking-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all var(--transition-base);
+    text-align: center;
+}
+
+.ranking-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.ranking-logo {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.ranking-info {
+    color: var(--color-white);
+}
+
+.ranking-name {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--color-white);
+    margin-bottom: var(--spacing-xs);
+}
+
+.ranking-year {
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+}
+
+.ranking-description {
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.7);
+    line-height: var(--line-height-relaxed);
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .rankings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quote-text {
+        font-size: var(--font-size-xl);
+    }
+}
+
+@media (max-width: 768px) {
+    .rankings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-text {
+        font-size: var(--font-size-lg);
+    }
+
+    .ranking-card {
+        padding: var(--spacing-lg);
+    }
+}
